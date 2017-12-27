@@ -14,8 +14,8 @@ Welcome to the TradingBot wiki!
 Scenes are like pages
 1. PascalCase for scene folders (`src/components/Home`)
 2. When creating a new scene do this in the following manner:
-- Add folder with name of scene . 
-- Add index.js with the scene in it . 
-- (optional) make `components` folder for subcomponents . 
-- (optional) make `images` folder . 
-- (optional) make `tests` folder with tests to test the folder . 
+- Add folder with name of scene
+- Add index.js with the scene in it
+- (optional) make `components` folder for subcomponents
+- (optional) make `images` folder
+- (optional) make `tests` folder with tests to test the folder
