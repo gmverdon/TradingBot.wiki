@@ -8,7 +8,7 @@ Welcome to the TradingBot wiki!
 - (optional) make `components` folder for subcomponents
 - (optional) make `images` folder
 - (optional) make `tests` folder with tests to test the folder
-3. Reusable components go into src/components    
+3. Reusable components go into `src/components`   
 
 ## Scenes
 Scenes are like pages
