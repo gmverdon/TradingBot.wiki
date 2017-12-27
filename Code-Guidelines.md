@@ -1,7 +1,5 @@
 Welcome to the TradingBot wiki!
 
-# Coding Guidelines
-
 ## Components
 1. PascalCase for component folders (`src/components/HelpButton`)
 2. When creating a new component do this in the following manner:
